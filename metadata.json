@@ -1,0 +1,6 @@
+{
+  "name": "SomaLink 2027",
+  "description": "Learning Without Limits — Complete School Management & Digital Learning Platform for Brightstar Integrated Secondary School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
